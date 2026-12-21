@@ -1,0 +1,33 @@
+{
+ "n": 3512,
+ "name": "Shutter Speed & Motion Storage Estimator",
+ "function": "estimates cards and backups for motion frames: gigabytes, per-card load and archive total",
+ "palette": "#fb7185",
+ "layout": "rail",
+ "port": 35120,
+ "defaults": [
+  200.0,
+  20.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  4.0,
+  2.0,
+  3200.0,
+  12.0
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"30\" width=\"84\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M30 90 L62 30 M58 90 L90 30\" stroke=\"#fb7185\" stroke-width=\"7\"/></svg>"
+}
