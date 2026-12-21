@@ -1,0 +1,10 @@
+name: ara3512
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shutter Speed & Motion Storage Estimator — estimates cards and backups for motion frames: gigabytes, per-card load and archive total (ARA 3512, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3512:
+    main: src/main.cr
